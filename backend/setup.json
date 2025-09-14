@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "setup": "npm install && npm run migrate && npm run seed",
+    "reset-db": "npm run db:reset",
+    "start-dev": "npm run dev"
+  }
+}
